@@ -75,9 +75,6 @@ src/
 - Las notas no se guardan: se pierden al cerrar la ventana.
 - Se puede transferir una observación vacía.
 
-## 🤖 Uso de IA
-
-La redacción de este README se hizo con ayuda de Claude (Anthropic), a partir del código del proyecto.
 
 ## 👤 Autor
 
